@@ -1,0 +1,52 @@
+{
+  "variants": {
+    "height=0": {
+      "model": "flenixroads:block/bluemap/mc_green_concrete_powder_0"
+    },
+    "height=1": {
+      "model": "flenixroads:block/bluemap/mc_green_concrete_powder_1"
+    },
+    "height=2": {
+      "model": "flenixroads:block/bluemap/mc_green_concrete_powder_2"
+    },
+    "height=3": {
+      "model": "flenixroads:block/bluemap/mc_green_concrete_powder_3"
+    },
+    "height=4": {
+      "model": "flenixroads:block/bluemap/mc_green_concrete_powder_4"
+    },
+    "height=5": {
+      "model": "flenixroads:block/bluemap/mc_green_concrete_powder_5"
+    },
+    "height=6": {
+      "model": "flenixroads:block/bluemap/mc_green_concrete_powder_6"
+    },
+    "height=7": {
+      "model": "flenixroads:block/bluemap/mc_green_concrete_powder_7"
+    },
+    "height=8": {
+      "model": "flenixroads:block/bluemap/mc_green_concrete_powder_8"
+    },
+    "height=9": {
+      "model": "flenixroads:block/bluemap/mc_green_concrete_powder_9"
+    },
+    "height=10": {
+      "model": "flenixroads:block/bluemap/mc_green_concrete_powder_10"
+    },
+    "height=11": {
+      "model": "flenixroads:block/bluemap/mc_green_concrete_powder_11"
+    },
+    "height=12": {
+      "model": "flenixroads:block/bluemap/mc_green_concrete_powder_12"
+    },
+    "height=13": {
+      "model": "flenixroads:block/bluemap/mc_green_concrete_powder_13"
+    },
+    "height=14": {
+      "model": "flenixroads:block/bluemap/mc_green_concrete_powder_14"
+    },
+    "height=15": {
+      "model": "flenixroads:block/bluemap/mc_green_concrete_powder_15"
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "variants": {
+    "height=0": {
+      "model": "flenixroads:block/bluemap/mc_smooth_basalt_0"
+    },
+    "height=1": {
+      "model": "flenixroads:block/bluemap/mc_smooth_basalt_1"
+    },
+    "height=2": {
+      "model": "flenixroads:block/bluemap/mc_smooth_basalt_2"
+    },
+    "height=3": {
+      "model": "flenixroads:block/bluemap/mc_smooth_basalt_3"
+    },
+    "height=4": {
+      "model": "flenixroads:block/bluemap/mc_smooth_basalt_4"
+    },
+    "height=5": {
+      "model": "flenixroads:block/bluemap/mc_smooth_basalt_5"
+    },
+    "height=6": {
+      "model": "flenixroads:block/bluemap/mc_smooth_basalt_6"
+    },
+    "height=7": {
+      "model": "flenixroads:block/bluemap/mc_smooth_basalt_7"
+    },
+    "height=8": {
+      "model": "flenixroads:block/bluemap/mc_smooth_basalt_8"
+    },
+    "height=9": {
+      "model": "flenixroads:block/bluemap/mc_smooth_basalt_9"
+    },
+    "height=10": {
+      "model": "flenixroads:block/bluemap/mc_smooth_basalt_10"
+    },
+    "height=11": {
+      "model": "flenixroads:block/bluemap/mc_smooth_basalt_11"
+    },
+    "height=12": {
+      "model": "flenixroads:block/bluemap/mc_smooth_basalt_12"
+    },
+    "height=13": {
+      "model": "flenixroads:block/bluemap/mc_smooth_basalt_13"
+    },
+    "height=14": {
+      "model": "flenixroads:block/bluemap/mc_smooth_basalt_14"
+    },
+    "height=15": {
+      "model": "flenixroads:block/bluemap/mc_smooth_basalt_15"
+    }
+  }
+}

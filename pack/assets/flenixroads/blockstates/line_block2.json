@@ -1,0 +1,52 @@
+{
+  "variants": {
+    "meta=0": {
+      "model": "flenixroads:block/bluemap/line_block2_0"
+    },
+    "meta=1": {
+      "model": "flenixroads:block/bluemap/line_block2_1"
+    },
+    "meta=2": {
+      "model": "flenixroads:block/bluemap/line_block2_2"
+    },
+    "meta=3": {
+      "model": "flenixroads:block/bluemap/line_block2_3"
+    },
+    "meta=4": {
+      "model": "flenixroads:block/bluemap/line_block2_4"
+    },
+    "meta=5": {
+      "model": "flenixroads:block/bluemap/line_block2_5"
+    },
+    "meta=6": {
+      "model": "flenixroads:block/bluemap/line_block2_6"
+    },
+    "meta=7": {
+      "model": "flenixroads:block/bluemap/line_block2_7"
+    },
+    "meta=8": {
+      "model": "flenixroads:block/bluemap/line_block2_8"
+    },
+    "meta=9": {
+      "model": "flenixroads:block/bluemap/line_block2_9"
+    },
+    "meta=10": {
+      "model": "flenixroads:block/bluemap/line_block2_10"
+    },
+    "meta=11": {
+      "model": "flenixroads:block/bluemap/line_block2_11"
+    },
+    "meta=12": {
+      "model": "flenixroads:block/bluemap/line_block2_12"
+    },
+    "meta=13": {
+      "model": "flenixroads:block/bluemap/line_block2_13"
+    },
+    "meta=14": {
+      "model": "flenixroads:block/bluemap/line_block2_14"
+    },
+    "meta=15": {
+      "model": "flenixroads:block/bluemap/line_block2_15"
+    }
+  }
+}

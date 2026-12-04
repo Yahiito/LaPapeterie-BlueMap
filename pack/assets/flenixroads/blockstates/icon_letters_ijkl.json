@@ -1,0 +1,52 @@
+{
+  "variants": {
+    "meta=0": {
+      "model": "flenixroads:block/bluemap/icon_letters_ijkl_0"
+    },
+    "meta=1": {
+      "model": "flenixroads:block/bluemap/icon_letters_ijkl_1"
+    },
+    "meta=2": {
+      "model": "flenixroads:block/bluemap/icon_letters_ijkl_2"
+    },
+    "meta=3": {
+      "model": "flenixroads:block/bluemap/icon_letters_ijkl_3"
+    },
+    "meta=4": {
+      "model": "flenixroads:block/bluemap/icon_letters_ijkl_4"
+    },
+    "meta=5": {
+      "model": "flenixroads:block/bluemap/icon_letters_ijkl_5"
+    },
+    "meta=6": {
+      "model": "flenixroads:block/bluemap/icon_letters_ijkl_6"
+    },
+    "meta=7": {
+      "model": "flenixroads:block/bluemap/icon_letters_ijkl_7"
+    },
+    "meta=8": {
+      "model": "flenixroads:block/bluemap/icon_letters_ijkl_8"
+    },
+    "meta=9": {
+      "model": "flenixroads:block/bluemap/icon_letters_ijkl_9"
+    },
+    "meta=10": {
+      "model": "flenixroads:block/bluemap/icon_letters_ijkl_10"
+    },
+    "meta=11": {
+      "model": "flenixroads:block/bluemap/icon_letters_ijkl_11"
+    },
+    "meta=12": {
+      "model": "flenixroads:block/bluemap/icon_letters_ijkl_12"
+    },
+    "meta=13": {
+      "model": "flenixroads:block/bluemap/icon_letters_ijkl_13"
+    },
+    "meta=14": {
+      "model": "flenixroads:block/bluemap/icon_letters_ijkl_14"
+    },
+    "meta=15": {
+      "model": "flenixroads:block/bluemap/icon_letters_ijkl_15"
+    }
+  }
+}

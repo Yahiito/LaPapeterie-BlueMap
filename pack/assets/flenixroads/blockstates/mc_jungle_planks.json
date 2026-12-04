@@ -1,0 +1,52 @@
+{
+  "variants": {
+    "height=0": {
+      "model": "flenixroads:block/bluemap/mc_jungle_planks_0"
+    },
+    "height=1": {
+      "model": "flenixroads:block/bluemap/mc_jungle_planks_1"
+    },
+    "height=2": {
+      "model": "flenixroads:block/bluemap/mc_jungle_planks_2"
+    },
+    "height=3": {
+      "model": "flenixroads:block/bluemap/mc_jungle_planks_3"
+    },
+    "height=4": {
+      "model": "flenixroads:block/bluemap/mc_jungle_planks_4"
+    },
+    "height=5": {
+      "model": "flenixroads:block/bluemap/mc_jungle_planks_5"
+    },
+    "height=6": {
+      "model": "flenixroads:block/bluemap/mc_jungle_planks_6"
+    },
+    "height=7": {
+      "model": "flenixroads:block/bluemap/mc_jungle_planks_7"
+    },
+    "height=8": {
+      "model": "flenixroads:block/bluemap/mc_jungle_planks_8"
+    },
+    "height=9": {
+      "model": "flenixroads:block/bluemap/mc_jungle_planks_9"
+    },
+    "height=10": {
+      "model": "flenixroads:block/bluemap/mc_jungle_planks_10"
+    },
+    "height=11": {
+      "model": "flenixroads:block/bluemap/mc_jungle_planks_11"
+    },
+    "height=12": {
+      "model": "flenixroads:block/bluemap/mc_jungle_planks_12"
+    },
+    "height=13": {
+      "model": "flenixroads:block/bluemap/mc_jungle_planks_13"
+    },
+    "height=14": {
+      "model": "flenixroads:block/bluemap/mc_jungle_planks_14"
+    },
+    "height=15": {
+      "model": "flenixroads:block/bluemap/mc_jungle_planks_15"
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "textures": {
+    "0": "malisisdoors:block/saloon_door",
+    "particle": "malisisdoors:block/saloon_door"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        4,
+        7.48
+      ],
+      "to": [
+        16,
+        28,
+        8.48
+      ],
+      "faces": {
+        "south": {
+          "uv": [
+            2,
+            1.667,
+            8,
+            16
+          ],
+          "texture": "#0"
+        },
+        "north": {
+          "uv": [
+            2,
+            1.667,
+            8,
+            16
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            2,
+            15,
+            5.667,
+            15.667
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            3.34,
+            0.708,
+            7.105,
+            1.778
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            12.333,
+            3.667,
+            12.667,
+            13.667
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            2,
+            1.667,
+            2.333,
+            16
+          ],
+          "texture": "#0"
+        }
+      }
+    }
+  ]
+}

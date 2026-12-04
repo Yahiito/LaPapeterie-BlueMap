@@ -1,0 +1,52 @@
+{
+  "variants": {
+    "height=0": {
+      "model": "flenixroads:block/bluemap/mc_end_stone_0"
+    },
+    "height=1": {
+      "model": "flenixroads:block/bluemap/mc_end_stone_1"
+    },
+    "height=2": {
+      "model": "flenixroads:block/bluemap/mc_end_stone_2"
+    },
+    "height=3": {
+      "model": "flenixroads:block/bluemap/mc_end_stone_3"
+    },
+    "height=4": {
+      "model": "flenixroads:block/bluemap/mc_end_stone_4"
+    },
+    "height=5": {
+      "model": "flenixroads:block/bluemap/mc_end_stone_5"
+    },
+    "height=6": {
+      "model": "flenixroads:block/bluemap/mc_end_stone_6"
+    },
+    "height=7": {
+      "model": "flenixroads:block/bluemap/mc_end_stone_7"
+    },
+    "height=8": {
+      "model": "flenixroads:block/bluemap/mc_end_stone_8"
+    },
+    "height=9": {
+      "model": "flenixroads:block/bluemap/mc_end_stone_9"
+    },
+    "height=10": {
+      "model": "flenixroads:block/bluemap/mc_end_stone_10"
+    },
+    "height=11": {
+      "model": "flenixroads:block/bluemap/mc_end_stone_11"
+    },
+    "height=12": {
+      "model": "flenixroads:block/bluemap/mc_end_stone_12"
+    },
+    "height=13": {
+      "model": "flenixroads:block/bluemap/mc_end_stone_13"
+    },
+    "height=14": {
+      "model": "flenixroads:block/bluemap/mc_end_stone_14"
+    },
+    "height=15": {
+      "model": "flenixroads:block/bluemap/mc_end_stone_15"
+    }
+  }
+}

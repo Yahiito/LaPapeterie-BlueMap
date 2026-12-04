@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "malisisdoors:block/bluemap_medieval_door",
+      "y": 180
+    },
+    "facing=south": {
+      "model": "malisisdoors:block/bluemap_medieval_door"
+    },
+    "facing=east": {
+      "model": "malisisdoors:block/bluemap_medieval_door",
+      "y": 270
+    },
+    "facing=west": {
+      "model": "malisisdoors:block/bluemap_medieval_door",
+      "y": 90
+    }
+  }
+}

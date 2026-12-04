@@ -1,0 +1,605 @@
+{
+ "MalisisDoors": [
+  {
+   "block": "custom_door",
+   "reason": "porte animée (BlockEntityRenderer), modèle JSON vide",
+   "solution": "porte vanilla en planches de chêne (le camouflage est stocké dans le bloc-entité)"
+  },
+  {
+   "block": "acacia_door",
+   "reason": "modèle OBJ (acacia_door.obj) dessiné par un BlockEntityRenderer",
+   "solution": "cubes tirés du modèle OBJ, porte fermée"
+  },
+  {
+   "block": "bamboo_door",
+   "reason": "modèle OBJ (bamboo_door.obj) dessiné par un BlockEntityRenderer",
+   "solution": "cubes tirés du modèle OBJ, porte fermée"
+  },
+  {
+   "block": "birch_door",
+   "reason": "modèle OBJ (birch_door.obj) dessiné par un BlockEntityRenderer",
+   "solution": "cubes tirés du modèle OBJ, porte fermée"
+  },
+  {
+   "block": "chalet_door",
+   "reason": "modèle OBJ (chalet_door.obj) dessiné par un BlockEntityRenderer",
+   "solution": "cubes tirés du modèle OBJ, porte fermée"
+  },
+  {
+   "block": "cherry_door",
+   "reason": "modèle OBJ (cherry_door.obj) dessiné par un BlockEntityRenderer",
+   "solution": "cubes tirés du modèle OBJ, porte fermée"
+  },
+  {
+   "block": "crimson_door",
+   "reason": "modèle OBJ (crimson_door.obj) dessiné par un BlockEntityRenderer",
+   "solution": "cubes tirés du modèle OBJ, porte fermée"
+  },
+  {
+   "block": "curtain_black",
+   "reason": "modèle OBJ (curtain.obj) dessiné par un BlockEntityRenderer",
+   "solution": "cubes tirés du modèle OBJ, porte fermée"
+  },
+  {
+   "block": "curtain_blue",
+   "reason": "modèle OBJ (curtain.obj) dessiné par un BlockEntityRenderer",
+   "solution": "cubes tirés du modèle OBJ, porte fermée"
+  },
+  {
+   "block": "curtain_brown",
+   "reason": "modèle OBJ (curtain.obj) dessiné par un BlockEntityRenderer",
+   "solution": "cubes tirés du modèle OBJ, porte fermée"
+  },
+  {
+   "block": "curtain_cyan",
+   "reason": "modèle OBJ (curtain.obj) dessiné par un BlockEntityRenderer",
+   "solution": "cubes tirés du modèle OBJ, porte fermée"
+  },
+  {
+   "block": "curtain_gray",
+   "reason": "modèle OBJ (curtain.obj) dessiné par un BlockEntityRenderer",
+   "solution": "cubes tirés du modèle OBJ, porte fermée"
+  },
+  {
+   "block": "curtain_green",
+   "reason": "modèle OBJ (curtain.obj) dessiné par un BlockEntityRenderer",
+   "solution": "cubes tirés du modèle OBJ, porte fermée"
+  },
+  {
+   "block": "curtain_light_blue",
+   "reason": "modèle OBJ (curtain.obj) dessiné par un BlockEntityRenderer",
+   "solution": "cubes tirés du modèle OBJ, porte fermée"
+  },
+  {
+   "block": "curtain_light_gray",
+   "reason": "modèle OBJ (curtain.obj) dessiné par un BlockEntityRenderer",
+   "solution": "cubes tirés du modèle OBJ, porte fermée"
+  },
+  {
+   "block": "curtain_lime",
+   "reason": "modèle OBJ (curtain.obj) dessiné par un BlockEntityRenderer",
+   "solution": "cubes tirés du modèle OBJ, porte fermée"
+  },
+  {
+   "block": "curtain_magenta",
+   "reason": "modèle OBJ (curtain.obj) dessiné par un BlockEntityRenderer",
+   "solution": "cubes tirés du modèle OBJ, porte fermée"
+  },
+  {
+   "block": "curtain_orange",
+   "reason": "modèle OBJ (curtain.obj) dessiné par un BlockEntityRenderer",
+   "solution": "cubes tirés du modèle OBJ, porte fermée"
+  },
+  {
+   "block": "curtain_pink",
+   "reason": "modèle OBJ (curtain.obj) dessiné par un BlockEntityRenderer",
+   "solution": "cubes tirés du modèle OBJ, porte fermée"
+  },
+  {
+   "block": "curtain_purple",
+   "reason": "modèle OBJ (curtain.obj) dessiné par un BlockEntityRenderer",
+   "solution": "cubes tirés du modèle OBJ, porte fermée"
+  },
+  {
+   "block": "curtain_red",
+   "reason": "modèle OBJ (curtain.obj) dessiné par un BlockEntityRenderer",
+   "solution": "cubes tirés du modèle OBJ, porte fermée"
+  },
+  {
+   "block": "curtain_white",
+   "reason": "modèle OBJ (curtain.obj) dessiné par un BlockEntityRenderer",
+   "solution": "cubes tirés du modèle OBJ, porte fermée"
+  },
+  {
+   "block": "curtain_yellow",
+   "reason": "modèle OBJ (curtain.obj) dessiné par un BlockEntityRenderer",
+   "solution": "cubes tirés du modèle OBJ, porte fermée"
+  },
+  {
+   "block": "dark_oak_door",
+   "reason": "modèle OBJ (dark_oak_door.obj) dessiné par un BlockEntityRenderer",
+   "solution": "cubes tirés du modèle OBJ, porte fermée"
+  },
+  {
+   "block": "entrance_door",
+   "reason": "modèle OBJ (entrance_door.obj) dessiné par un BlockEntityRenderer",
+   "solution": "cubes tirés du modèle OBJ, porte fermée"
+  },
+  {
+   "block": "factory_door",
+   "reason": "modèle OBJ (factory_door.obj) dessiné par un BlockEntityRenderer",
+   "solution": "cubes tirés du modèle OBJ, porte fermée"
+  },
+  {
+   "block": "glass_door",
+   "reason": "modèle OBJ (glass_door.obj) dessiné par un BlockEntityRenderer",
+   "solution": "cubes tirés du modèle OBJ, porte fermée"
+  },
+  {
+   "block": "interior_door",
+   "reason": "modèle OBJ (interior_door.obj) dessiné par un BlockEntityRenderer",
+   "solution": "cubes tirés du modèle OBJ, porte fermée"
+  },
+  {
+   "block": "iron_door",
+   "reason": "modèle OBJ (iron_door.obj) dessiné par un BlockEntityRenderer",
+   "solution": "cubes tirés du modèle OBJ, porte fermée"
+  },
+  {
+   "block": "iron_sliding_door",
+   "reason": "modèle OBJ (iron_sliding_door.obj) dessiné par un BlockEntityRenderer",
+   "solution": "cubes tirés du modèle OBJ, porte fermée"
+  },
+  {
+   "block": "jail_door",
+   "reason": "modèle OBJ (jail_door.obj) dessiné par un BlockEntityRenderer",
+   "solution": "cubes tirés du modèle OBJ, porte fermée"
+  },
+  {
+   "block": "jungle_door",
+   "reason": "modèle OBJ (jungle_door.obj) dessiné par un BlockEntityRenderer",
+   "solution": "cubes tirés du modèle OBJ, porte fermée"
+  },
+  {
+   "block": "laboratory_door",
+   "reason": "modèle OBJ (laboratory_door.obj) dessiné par un BlockEntityRenderer",
+   "solution": "cubes tirés du modèle OBJ, porte fermée"
+  },
+  {
+   "block": "mangrove_door",
+   "reason": "modèle OBJ (mangrove_door.obj) dessiné par un BlockEntityRenderer",
+   "solution": "cubes tirés du modèle OBJ, porte fermée"
+  },
+  {
+   "block": "metal_door",
+   "reason": "modèle OBJ (metal_door.obj) dessiné par un BlockEntityRenderer",
+   "solution": "cubes tirés du modèle OBJ, porte fermée"
+  },
+  {
+   "block": "oak_door",
+   "reason": "modèle OBJ (oak_door.obj) dessiné par un BlockEntityRenderer",
+   "solution": "cubes tirés du modèle OBJ, porte fermée"
+  },
+  {
+   "block": "saloon_door",
+   "reason": "modèle OBJ (saloon_door.obj) dessiné par un BlockEntityRenderer",
+   "solution": "cubes tirés du modèle OBJ, porte fermée"
+  },
+  {
+   "block": "shoji_door",
+   "reason": "modèle OBJ (shoji_door.obj) dessiné par un BlockEntityRenderer",
+   "solution": "cubes tirés du modèle OBJ, porte fermée"
+  },
+  {
+   "block": "spruce_door",
+   "reason": "modèle OBJ (spruce_door.obj) dessiné par un BlockEntityRenderer",
+   "solution": "cubes tirés du modèle OBJ, porte fermée"
+  },
+  {
+   "block": "warped_door",
+   "reason": "modèle OBJ (warped_door.obj) dessiné par un BlockEntityRenderer",
+   "solution": "cubes tirés du modèle OBJ, porte fermée"
+  },
+  {
+   "block": "wood_sliding_door",
+   "reason": "modèle OBJ (wood_sliding_door.obj) dessiné par un BlockEntityRenderer",
+   "solution": "cubes tirés du modèle OBJ, porte fermée"
+  },
+  {
+   "block": "vertical_hatch",
+   "reason": "modèle OBJ (vertical_hatch.obj) dessiné par un BlockEntityRenderer",
+   "solution": "cubes tirés du modèle OBJ, porte fermée"
+  },
+  {
+   "block": "iron_trapdoor",
+   "reason": "trappe animée (BlockEntityRenderer), modèle JSON vide",
+   "solution": "trappe vanilla (gabarit template_trapdoor)"
+  },
+  {
+   "block": "sliding_trapdoor",
+   "reason": "trappe animée (BlockEntityRenderer), modèle JSON vide",
+   "solution": "trappe vanilla (gabarit template_trapdoor)"
+  },
+  {
+   "block": "oak_trapdoor",
+   "reason": "trappe animée (BlockEntityRenderer), modèle JSON vide",
+   "solution": "trappe vanilla (gabarit template_trapdoor)"
+  },
+  {
+   "block": "spruce_trapdoor",
+   "reason": "trappe animée (BlockEntityRenderer), modèle JSON vide",
+   "solution": "trappe vanilla (gabarit template_trapdoor)"
+  },
+  {
+   "block": "birch_trapdoor",
+   "reason": "trappe animée (BlockEntityRenderer), modèle JSON vide",
+   "solution": "trappe vanilla (gabarit template_trapdoor)"
+  },
+  {
+   "block": "jungle_trapdoor",
+   "reason": "trappe animée (BlockEntityRenderer), modèle JSON vide",
+   "solution": "trappe vanilla (gabarit template_trapdoor)"
+  },
+  {
+   "block": "acacia_trapdoor",
+   "reason": "trappe animée (BlockEntityRenderer), modèle JSON vide",
+   "solution": "trappe vanilla (gabarit template_trapdoor)"
+  },
+  {
+   "block": "dark_oak_trapdoor",
+   "reason": "trappe animée (BlockEntityRenderer), modèle JSON vide",
+   "solution": "trappe vanilla (gabarit template_trapdoor)"
+  },
+  {
+   "block": "mangrove_trapdoor",
+   "reason": "trappe animée (BlockEntityRenderer), modèle JSON vide",
+   "solution": "trappe vanilla (gabarit template_trapdoor)"
+  },
+  {
+   "block": "cherry_trapdoor",
+   "reason": "trappe animée (BlockEntityRenderer), modèle JSON vide",
+   "solution": "trappe vanilla (gabarit template_trapdoor)"
+  },
+  {
+   "block": "bamboo_trapdoor",
+   "reason": "trappe animée (BlockEntityRenderer), modèle JSON vide",
+   "solution": "trappe vanilla (gabarit template_trapdoor)"
+  },
+  {
+   "block": "crimson_trapdoor",
+   "reason": "trappe animée (BlockEntityRenderer), modèle JSON vide",
+   "solution": "trappe vanilla (gabarit template_trapdoor)"
+  },
+  {
+   "block": "warped_trapdoor",
+   "reason": "trappe animée (BlockEntityRenderer), modèle JSON vide",
+   "solution": "trappe vanilla (gabarit template_trapdoor)"
+  },
+  {
+   "block": "camo_fence_gate",
+   "reason": "portillon animé (BlockEntityRenderer), modèle JSON vide",
+   "solution": "portillon vanilla (gabarit template_fence_gate)"
+  },
+  {
+   "block": "oak_fence_gate",
+   "reason": "portillon animé (BlockEntityRenderer), modèle JSON vide",
+   "solution": "portillon vanilla (gabarit template_fence_gate)"
+  },
+  {
+   "block": "spruce_fence_gate",
+   "reason": "portillon animé (BlockEntityRenderer), modèle JSON vide",
+   "solution": "portillon vanilla (gabarit template_fence_gate)"
+  },
+  {
+   "block": "birch_fence_gate",
+   "reason": "portillon animé (BlockEntityRenderer), modèle JSON vide",
+   "solution": "portillon vanilla (gabarit template_fence_gate)"
+  },
+  {
+   "block": "jungle_fence_gate",
+   "reason": "portillon animé (BlockEntityRenderer), modèle JSON vide",
+   "solution": "portillon vanilla (gabarit template_fence_gate)"
+  },
+  {
+   "block": "acacia_fence_gate",
+   "reason": "portillon animé (BlockEntityRenderer), modèle JSON vide",
+   "solution": "portillon vanilla (gabarit template_fence_gate)"
+  },
+  {
+   "block": "dark_oak_fence_gate",
+   "reason": "portillon animé (BlockEntityRenderer), modèle JSON vide",
+   "solution": "portillon vanilla (gabarit template_fence_gate)"
+  },
+  {
+   "block": "mangrove_fence_gate",
+   "reason": "portillon animé (BlockEntityRenderer), modèle JSON vide",
+   "solution": "portillon vanilla (gabarit template_fence_gate)"
+  },
+  {
+   "block": "cherry_fence_gate",
+   "reason": "portillon animé (BlockEntityRenderer), modèle JSON vide",
+   "solution": "portillon vanilla (gabarit template_fence_gate)"
+  },
+  {
+   "block": "bamboo_fence_gate",
+   "reason": "portillon animé (BlockEntityRenderer), modèle JSON vide",
+   "solution": "portillon vanilla (gabarit template_fence_gate)"
+  },
+  {
+   "block": "crimson_fence_gate",
+   "reason": "portillon animé (BlockEntityRenderer), modèle JSON vide",
+   "solution": "portillon vanilla (gabarit template_fence_gate)"
+  },
+  {
+   "block": "warped_fence_gate",
+   "reason": "portillon animé (BlockEntityRenderer), modèle JSON vide",
+   "solution": "portillon vanilla (gabarit template_fence_gate)"
+  },
+  {
+   "block": "big_door_acacia_3x3",
+   "reason": "grande porte 3x3 (BlockEntityRenderer + parties invisibles)",
+   "solution": "un seul panneau texturé couvrant toute la porte, posé sur le bloc principal"
+  },
+  {
+   "block": "big_door_birch_3x3",
+   "reason": "grande porte 3x3 (BlockEntityRenderer + parties invisibles)",
+   "solution": "un seul panneau texturé couvrant toute la porte, posé sur le bloc principal"
+  },
+  {
+   "block": "big_door_dark_oak_3x3",
+   "reason": "grande porte 3x3 (BlockEntityRenderer + parties invisibles)",
+   "solution": "un seul panneau texturé couvrant toute la porte, posé sur le bloc principal"
+  },
+  {
+   "block": "big_door_iron_3x3",
+   "reason": "grande porte 3x3 (BlockEntityRenderer + parties invisibles)",
+   "solution": "un seul panneau texturé couvrant toute la porte, posé sur le bloc principal"
+  },
+  {
+   "block": "big_door_jungle_3x3",
+   "reason": "grande porte 3x3 (BlockEntityRenderer + parties invisibles)",
+   "solution": "un seul panneau texturé couvrant toute la porte, posé sur le bloc principal"
+  },
+  {
+   "block": "big_door_oak_3x3",
+   "reason": "grande porte 3x3 (BlockEntityRenderer + parties invisibles)",
+   "solution": "un seul panneau texturé couvrant toute la porte, posé sur le bloc principal"
+  },
+  {
+   "block": "big_door_rusty_3x3",
+   "reason": "grande porte 3x3 (BlockEntityRenderer + parties invisibles)",
+   "solution": "un seul panneau texturé couvrant toute la porte, posé sur le bloc principal"
+  },
+  {
+   "block": "big_door_spruce_3x3",
+   "reason": "grande porte 3x3 (BlockEntityRenderer + parties invisibles)",
+   "solution": "un seul panneau texturé couvrant toute la porte, posé sur le bloc principal"
+  },
+  {
+   "block": "carriage_door",
+   "reason": "grande porte 4x5 (BlockEntityRenderer + parties invisibles)",
+   "solution": "un seul panneau texturé couvrant toute la porte, posé sur le bloc principal"
+  },
+  {
+   "block": "medieval_door",
+   "reason": "grande porte 4x5 (BlockEntityRenderer + parties invisibles)",
+   "solution": "un seul panneau texturé couvrant toute la porte, posé sur le bloc principal"
+  },
+  {
+   "block": "hitech_door",
+   "reason": "modèle OBJ (hitechdoor.obj), multibloc 3x2",
+   "solution": "cubes tirés du modèle OBJ, porte fermée"
+  },
+  {
+   "block": "rusty_hatch",
+   "reason": "modèle OBJ (rusty_hatch.obj), multibloc 2x2",
+   "solution": "cubes tirés du modèle OBJ, trappe fermée"
+  },
+  {
+   "block": "garage_door",
+   "reason": "panneaux animés (BlockEntityRenderer)",
+   "solution": "un panneau centré par bloc, porte fermée"
+  },
+  {
+   "block": "rusty_ladder",
+   "reason": "échelle dessinée par un BlockEntityRenderer",
+   "solution": "échelle vanilla (gabarit ladder) avec la texture rouillée"
+  },
+  {
+   "block": "multiblock_part",
+   "reason": "partie invisible d’un multibloc (voulu)",
+   "solution": "aucune : le bloc principal dessine toute la porte"
+  },
+  {
+   "block": "forcefield",
+   "reason": "champ de force dessiné par un BlockEntityRenderer (translucide, animé)",
+   "solution": "non traité : invisible sur la carte, comme en jeu quand il est coupé"
+  }
+ ],
+ "Electricity": [
+  {
+   "block": "battery",
+   "reason": "modèle OBJ (loader forge:obj)",
+   "solution": "même chemin de modèle, remplacé par des cubes tirés du modèle OBJ"
+  },
+  {
+   "block": "electric_furnace",
+   "reason": "modèle OBJ (loader forge:obj)",
+   "solution": "même chemin de modèle, remplacé par des cubes tirés du modèle OBJ"
+  },
+  {
+   "block": "fuel_generator_200v",
+   "reason": "modèle OBJ (loader forge:obj)",
+   "solution": "même chemin de modèle, remplacé par des cubes tirés du modèle OBJ"
+  },
+  {
+   "block": "fuel_generator_50v",
+   "reason": "modèle OBJ (loader forge:obj)",
+   "solution": "même chemin de modèle, remplacé par des cubes tirés du modèle OBJ"
+  },
+  {
+   "block": "solar_panel",
+   "reason": "modèle OBJ (loader forge:obj)",
+   "solution": "même chemin de modèle, remplacé par des cubes tirés du modèle OBJ"
+  }
+ ],
+ "FlenixRoads": [
+  {
+   "block": "double_line_block1",
+   "reason": "bloc invisible : la peinture est dessinée par la route en dessous (SurfaceModel)",
+   "solution": "décalque posé au sol du bloc (texture selon meta, sans le choix automatique selon les voisins)"
+  },
+  {
+   "block": "double_line_block2",
+   "reason": "bloc invisible : la peinture est dessinée par la route en dessous (SurfaceModel)",
+   "solution": "décalque posé au sol du bloc (texture selon meta, sans le choix automatique selon les voisins)"
+  },
+  {
+   "block": "icon_block1",
+   "reason": "bloc invisible : la peinture est dessinée par la route en dessous (SurfaceModel)",
+   "solution": "décalque posé au sol du bloc (texture selon meta, sans le choix automatique selon les voisins)"
+  },
+  {
+   "block": "icon_block2",
+   "reason": "bloc invisible : la peinture est dessinée par la route en dessous (SurfaceModel)",
+   "solution": "décalque posé au sol du bloc (texture selon meta, sans le choix automatique selon les voisins)"
+  },
+  {
+   "block": "icon_block3",
+   "reason": "bloc invisible : la peinture est dessinée par la route en dessous (SurfaceModel)",
+   "solution": "décalque posé au sol du bloc (texture selon meta, sans le choix automatique selon les voisins)"
+  },
+  {
+   "block": "icon_letters_2345",
+   "reason": "bloc invisible : la peinture est dessinée par la route en dessous (SurfaceModel)",
+   "solution": "décalque posé au sol du bloc (texture selon meta, sans le choix automatique selon les voisins)"
+  },
+  {
+   "block": "icon_letters_6789",
+   "reason": "bloc invisible : la peinture est dessinée par la route en dessous (SurfaceModel)",
+   "solution": "décalque posé au sol du bloc (texture selon meta, sans le choix automatique selon les voisins)"
+  },
+  {
+   "block": "icon_letters_abcd",
+   "reason": "bloc invisible : la peinture est dessinée par la route en dessous (SurfaceModel)",
+   "solution": "décalque posé au sol du bloc (texture selon meta, sans le choix automatique selon les voisins)"
+  },
+  {
+   "block": "icon_letters_efgh",
+   "reason": "bloc invisible : la peinture est dessinée par la route en dessous (SurfaceModel)",
+   "solution": "décalque posé au sol du bloc (texture selon meta, sans le choix automatique selon les voisins)"
+  },
+  {
+   "block": "icon_letters_ijkl",
+   "reason": "bloc invisible : la peinture est dessinée par la route en dessous (SurfaceModel)",
+   "solution": "décalque posé au sol du bloc (texture selon meta, sans le choix automatique selon les voisins)"
+  },
+  {
+   "block": "icon_letters_misc",
+   "reason": "bloc invisible : la peinture est dessinée par la route en dessous (SurfaceModel)",
+   "solution": "décalque posé au sol du bloc (texture selon meta, sans le choix automatique selon les voisins)"
+  },
+  {
+   "block": "icon_letters_mnop",
+   "reason": "bloc invisible : la peinture est dessinée par la route en dessous (SurfaceModel)",
+   "solution": "décalque posé au sol du bloc (texture selon meta, sans le choix automatique selon les voisins)"
+  },
+  {
+   "block": "icon_letters_qrst",
+   "reason": "bloc invisible : la peinture est dessinée par la route en dessous (SurfaceModel)",
+   "solution": "décalque posé au sol du bloc (texture selon meta, sans le choix automatique selon les voisins)"
+  },
+  {
+   "block": "icon_letters_uvwx",
+   "reason": "bloc invisible : la peinture est dessinée par la route en dessous (SurfaceModel)",
+   "solution": "décalque posé au sol du bloc (texture selon meta, sans le choix automatique selon les voisins)"
+  },
+  {
+   "block": "icon_letters_yz01",
+   "reason": "bloc invisible : la peinture est dessinée par la route en dessous (SurfaceModel)",
+   "solution": "décalque posé au sol du bloc (texture selon meta, sans le choix automatique selon les voisins)"
+  },
+  {
+   "block": "line_block1",
+   "reason": "bloc invisible : la peinture est dessinée par la route en dessous (SurfaceModel)",
+   "solution": "décalque posé au sol du bloc (texture selon meta, sans le choix automatique selon les voisins)"
+  },
+  {
+   "block": "line_block2",
+   "reason": "bloc invisible : la peinture est dessinée par la route en dessous (SurfaceModel)",
+   "solution": "décalque posé au sol du bloc (texture selon meta, sans le choix automatique selon les voisins)"
+  },
+  {
+   "block": "line_block3",
+   "reason": "bloc invisible : la peinture est dessinée par la route en dessous (SurfaceModel)",
+   "solution": "décalque posé au sol du bloc (texture selon meta, sans le choix automatique selon les voisins)"
+  },
+  {
+   "block": "line_block4",
+   "reason": "bloc invisible : la peinture est dessinée par la route en dessous (SurfaceModel)",
+   "solution": "décalque posé au sol du bloc (texture selon meta, sans le choix automatique selon les voisins)"
+  },
+  {
+   "block": "routes, trottoirs et surfaces mc_* (206 blocs)",
+   "reason": "modèle calculé en Java (SurfaceModel : hauteur, pentes, peinture, bordures)",
+   "solution": "dalle de la bonne hauteur (height 0 à 15) avec la texture du bloc ; pas de pente ni de bordure"
+  }
+ ],
+ "ArchitectureCraft": [
+  {
+   "block": "shape",
+   "reason": "BakedModel calculé en Java ; forme et matériau stockés dans le bloc-entité (absents de l’état du bloc)",
+   "solution": "bloc plein en pierre lisse (BlueMap ne peut pas lire la forme ni le matériau)"
+  },
+  {
+   "block": "sawbench",
+   "reason": "BakedModel Java (SawbenchModel, modèle .smeg)",
+   "solution": "table et lame simplifiées (le blockstate du mod reste utilisé)"
+  }
+ ],
+ "CinemaTV": [
+  {
+   "block": "drink_glass",
+   "reason": "verre dessiné par un BlockEntityRenderer (modèle JSON vide)",
+   "solution": "petit verre simplifié"
+  },
+  {
+   "block": "screen, video_screen",
+   "reason": "image ou vidéo dessinée par un BlockEntityRenderer",
+   "solution": "aucune : le cadre (JSON) s’affiche déjà, le contenu ne peut pas l’être"
+  }
+ ],
+ "Véhicules": [
+  {
+   "block": "totem_prix",
+   "reason": "totem dessiné par un BlockEntityRenderer (taille réglable, prix en direct)",
+   "solution": "bloc gris plein (sans le texte ni les prix)"
+  },
+  {
+   "block": "partie_structure",
+   "reason": "partie invisible des multiblocs (totem, pompe)",
+   "solution": "bloc gris plein pour le totem ; la case au-dessus du bloc principal reste vide (pompe)"
+  }
+ ],
+ "MTR (addon + Minecraft Transit Railway)": [
+  {
+   "block": "rails, caténaires, trains",
+   "reason": "ce ne sont pas des blocs : MTR les dessine lui-même entre les nœuds",
+   "solution": "impossible avec un pack de ressources (seuls les nœuds de rail et les blocs de gare, déjà en JSON, apparaissent)"
+  }
+ ],
+ "MTR": [
+  {
+   "block": "ecran_departs, ecran_arrivees",
+   "reason": "texte des horaires dessiné par un BlockEntityRenderer",
+   "solution": "aucune : le boîtier (JSON) s’affiche déjà"
+  }
+ ],
+ "Économie": [
+  {
+   "block": "frigo, etagere, caisse…",
+   "reason": "seuls les articles posés dessus sont dessinés par un BlockEntityRenderer",
+   "solution": "aucune : les meubles sont en JSON (le haut du frigo est vide exprès, le bas fait 2 blocs)"
+  }
+ ]
+}

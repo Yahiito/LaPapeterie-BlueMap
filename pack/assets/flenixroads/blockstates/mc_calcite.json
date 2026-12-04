@@ -1,0 +1,52 @@
+{
+  "variants": {
+    "height=0": {
+      "model": "flenixroads:block/bluemap/mc_calcite_0"
+    },
+    "height=1": {
+      "model": "flenixroads:block/bluemap/mc_calcite_1"
+    },
+    "height=2": {
+      "model": "flenixroads:block/bluemap/mc_calcite_2"
+    },
+    "height=3": {
+      "model": "flenixroads:block/bluemap/mc_calcite_3"
+    },
+    "height=4": {
+      "model": "flenixroads:block/bluemap/mc_calcite_4"
+    },
+    "height=5": {
+      "model": "flenixroads:block/bluemap/mc_calcite_5"
+    },
+    "height=6": {
+      "model": "flenixroads:block/bluemap/mc_calcite_6"
+    },
+    "height=7": {
+      "model": "flenixroads:block/bluemap/mc_calcite_7"
+    },
+    "height=8": {
+      "model": "flenixroads:block/bluemap/mc_calcite_8"
+    },
+    "height=9": {
+      "model": "flenixroads:block/bluemap/mc_calcite_9"
+    },
+    "height=10": {
+      "model": "flenixroads:block/bluemap/mc_calcite_10"
+    },
+    "height=11": {
+      "model": "flenixroads:block/bluemap/mc_calcite_11"
+    },
+    "height=12": {
+      "model": "flenixroads:block/bluemap/mc_calcite_12"
+    },
+    "height=13": {
+      "model": "flenixroads:block/bluemap/mc_calcite_13"
+    },
+    "height=14": {
+      "model": "flenixroads:block/bluemap/mc_calcite_14"
+    },
+    "height=15": {
+      "model": "flenixroads:block/bluemap/mc_calcite_15"
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "facing=north,top=false": {
+      "model": "malisisdoors:block/bluemap_rusty_hatch",
+      "y": 180
+    },
+    "facing=north,top=true": {
+      "model": "malisisdoors:block/bluemap_rusty_hatch",
+      "y": 180
+    },
+    "facing=south,top=false": {
+      "model": "malisisdoors:block/bluemap_rusty_hatch"
+    },
+    "facing=south,top=true": {
+      "model": "malisisdoors:block/bluemap_rusty_hatch"
+    },
+    "facing=east,top=false": {
+      "model": "malisisdoors:block/bluemap_rusty_hatch",
+      "y": 270
+    },
+    "facing=east,top=true": {
+      "model": "malisisdoors:block/bluemap_rusty_hatch",
+      "y": 270
+    },
+    "facing=west,top=false": {
+      "model": "malisisdoors:block/bluemap_rusty_hatch",
+      "y": 90
+    },
+    "facing=west,top=true": {
+      "model": "malisisdoors:block/bluemap_rusty_hatch",
+      "y": 90
+    }
+  }
+}

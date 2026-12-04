@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/ladder",
+  "textures": {
+    "texture": "malisisdoors:block/rusty_hatch_handle",
+    "particle": "malisisdoors:block/rusty_hatch_handle"
+  }
+}

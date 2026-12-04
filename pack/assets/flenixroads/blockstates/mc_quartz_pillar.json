@@ -1,0 +1,52 @@
+{
+  "variants": {
+    "height=0": {
+      "model": "flenixroads:block/bluemap/mc_quartz_pillar_0"
+    },
+    "height=1": {
+      "model": "flenixroads:block/bluemap/mc_quartz_pillar_1"
+    },
+    "height=2": {
+      "model": "flenixroads:block/bluemap/mc_quartz_pillar_2"
+    },
+    "height=3": {
+      "model": "flenixroads:block/bluemap/mc_quartz_pillar_3"
+    },
+    "height=4": {
+      "model": "flenixroads:block/bluemap/mc_quartz_pillar_4"
+    },
+    "height=5": {
+      "model": "flenixroads:block/bluemap/mc_quartz_pillar_5"
+    },
+    "height=6": {
+      "model": "flenixroads:block/bluemap/mc_quartz_pillar_6"
+    },
+    "height=7": {
+      "model": "flenixroads:block/bluemap/mc_quartz_pillar_7"
+    },
+    "height=8": {
+      "model": "flenixroads:block/bluemap/mc_quartz_pillar_8"
+    },
+    "height=9": {
+      "model": "flenixroads:block/bluemap/mc_quartz_pillar_9"
+    },
+    "height=10": {
+      "model": "flenixroads:block/bluemap/mc_quartz_pillar_10"
+    },
+    "height=11": {
+      "model": "flenixroads:block/bluemap/mc_quartz_pillar_11"
+    },
+    "height=12": {
+      "model": "flenixroads:block/bluemap/mc_quartz_pillar_12"
+    },
+    "height=13": {
+      "model": "flenixroads:block/bluemap/mc_quartz_pillar_13"
+    },
+    "height=14": {
+      "model": "flenixroads:block/bluemap/mc_quartz_pillar_14"
+    },
+    "height=15": {
+      "model": "flenixroads:block/bluemap/mc_quartz_pillar_15"
+    }
+  }
+}
