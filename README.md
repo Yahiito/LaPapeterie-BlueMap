@@ -26,17 +26,34 @@
 
 ## ✨ Fonctionnalités
 
-BlueMap lit les modèles JSON des jars de mods, mais pas les modèles OBJ, les `BlockEntityRenderer` ni les modèles calculés en Java : ces blocs restent invisibles sur la carte. Ce pack leur donne des modèles JSON simplifiés, aux mêmes chemins `assets/<modid>/blockstates|models` que les mods :
+BlueMap lit les modèles JSON des jars de mods, mais pas les modèles OBJ, les `BlockEntityRenderer` ni les modèles calculés en Java : ces blocs restent invisibles sur la carte. Ce pack leur donne des modèles JSON simplifiés, aux mêmes chemins `assets/<modid>/blockstates|models` que les mods.
 
-- **MalisisDoors** : toutes les portes (cubes tirés des modèles OBJ), rideaux, trappes, portillons, grandes portes 3x3 et 4x5, porte high-tech, porte de garage, trappe et échelle rouillées. Les portes sont toujours dessinées fermées.
+### 🚪 Portes (MalisisDoors)
+
+- Toutes les portes à modèle OBJ converties en cubes (bois vanilla, chalet, rideaux…), toujours dessinées fermées.
+- Trappes et portillons sur les gabarits vanilla (`template_trapdoor`, `template_fence_gate`).
+- Grandes portes 3x3 et 4x5, porte high-tech et porte de garage : un panneau texturé couvrant toute la porte, posé sur le bloc principal.
+- Trappe et échelle rouillées ; porte camouflable rendue en porte de chêne vanilla.
+
+### 🛣️ Routes (FlenixRoads)
+
+- Routes, trottoirs et surfaces en dalles de la bonne hauteur (0 à 15) avec la texture du bloc.
+- Peintures au sol (lignes, doubles lignes, icônes, lettres et chiffres) en décalque posé sur le bloc.
+
+### ⚡ Machines et décor
+
 - **Electricity** : batterie, four électrique, générateurs 50 V et 200 V, panneau solaire (modèles OBJ convertis en cubes).
-- **FlenixRoads** : routes, trottoirs et surfaces à la bonne hauteur (0 à 15), peintures au sol en décalque.
-- **ArchitectureCraft** : établi de sciage ; les formes deviennent des blocs pleins (forme et matériau ne sont pas lisibles par BlueMap).
+- **ArchitectureCraft** : établi de sciage simplifié ; les formes deviennent des blocs pleins (forme et matériau ne sont pas lisibles par BlueMap).
 - **CinemaTV** : verres posés.
-- **Véhicules** : totem des prix et ses parties.
-- Aucune texture copiée : le pack réutilise les textures 64x64 des jars des mods et celles de Faithful 64x pour les blocs vanilla.
+- **Véhicules** : totem des prix et ses parties, en bloc gris plein.
 
-La liste complète, bloc par bloc, avec la raison et la solution : [BLOCS.md](BLOCS.md). Hors de portée d'un pack : rails et trains de MTR (ce ne sont pas des blocs), contenu des écrans, prix du totem, articles posés sur les meubles.
+### 🎨 Textures et génération
+
+- Aucune texture copiée : le pack réutilise les textures 64x64 des jars des mods et celles de Faithful 64x pour les blocs vanilla.
+- Pack généré et vérifié par script (JSON, modèles, textures) depuis les dépôts des mods.
+- Liste complète, bloc par bloc, avec la raison et la solution : [BLOCS.md](BLOCS.md) (et `blocs.json`).
+
+Hors de portée d'un pack : rails et trains de MTR (ce ne sont pas des blocs), contenu des écrans, prix du totem, articles posés sur les meubles.
 
 ## 📦 Installation
 
@@ -90,6 +107,7 @@ La Papeterie est une suite de mods développée par **Bready**, en collaboration
 | [La Papeterie - MTR](https://github.com/Yahiito/LaPapeterie-MTR) | Yahiito | Addon Minecraft Transit Railway : rails tout droit et rapides, styles de voie, rames, écrans et annonces de gare. |
 | [La Papeterie - NoCraft](https://github.com/Yahiito/LaPapeterie-NoCraft) | Yahiito | Désactivation des recettes de craft en jeu, par recette ou par mod. |
 | [La Papeterie - PersoManager](https://github.com/Bready214/LaPapeterie-PersoManager) | Bready | Création et personnalisation du personnage (taille, carrure, tête, couleur, nom RP). |
+| [La Papeterie - Temps](https://github.com/Yahiito/LaPapeterie-Temps) | Yahiito | Durée des journées réglable, soleil qui se couche plus tard l'été, calendrier du monde commun aux mods. |
 | [La Papeterie - Véhicules](https://github.com/Yahiito/LaPapeterie-Vehicules) | Yahiito | Addon Immersive Vehicles : stations-service, radars, avis de contravention, cartes grises. |
 | [La Papeterie - WorldGuard](https://github.com/Yahiito/LaPapeterie-WorldGuard) | Yahiito | Régions protégées avec flags, membres et règles pour chaque mod installé. |
 
